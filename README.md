@@ -1,69 +1,18 @@
-# DONGLUOJI | 董逻辑
+# Dong Logic · 董逻辑
 
-**Creator of Narrative Engineering**
+**Technology & Business · 科技与商业**
 
-[Official website](https://dongluoji.com/) · [Narrative Engineering research](https://github.com/DONGLUOJI/narrative-engineering)
+What takes a customer from “That looks interesting” to “I’ll take it”?
 
-Exploring the underlying dynamics of information,
-narratives, attention, expectations, capital,
-and human behavior.
+我研究好产品如何被看见、被理解、被选择。这里记录我用来检验商业判断的方法和实验。
 
-## Featured Research
+## 从这里开始 · Selected work
 
-- [Market Narrative Validation](https://github.com/DONGLUOJI/narrative-engineering/blob/main/docs/market-narrative-validation.md) applies the framework to investment research, with a reusable research card and a hypothetical supply-chain case.
-- [Core Theory](https://github.com/DONGLUOJI/narrative-engineering/blob/main/docs/theory.md) defines the framework and the signals to observe at each stage.
-- [Research Methods](https://github.com/DONGLUOJI/narrative-engineering/blob/main/docs/methods.md) explains how to identify, construct, and test a narrative.
+- **[市场研究卡 · Research card](https://github.com/DONGLUOJI/narrative-engineering/blob/main/docs/market-narrative-validation.md)**  
+  一场机器人演示引发热议，供应商就会接到更多订单吗？用一个假设案例练习追踪采购和交付证据。
+- **[七天决策实验 · The 7-Day Experiment](https://www.dongluoji.com/experiment?lang=zh)**  
+  一个要花四年的决定，能不能先试七天？
+- **[品象 · PINXIANG](https://www.dongluoji.com/pinxiang)**  
+  从顾客的真实疑问出发，帮企业和个人建立内容营销体系。
 
-## About Me
-
-I am developing Narrative Engineering, an
-interdisciplinary framework for understanding
-how narratives shape perception, decisions,
-markets, and business outcomes.
-
-## Research Framework
-
-Information → Narrative → Attention →
-Expectations → Capital → Behavior
-
-## Research Areas
-
-- Narrative Engineering
-- Artificial Intelligence & Agent Systems
-- Information Asymmetry
-- Attention Economics
-- Capital Markets & Behavioral Finance
-- Business Strategy
-- Human-AI Collaboration
-
-## Research Roadmap
-
-- `narrative-engineering`  
-  Theoretical frameworks and methodologies.
-
-- `narrative-research`  
-  Research, experiments, and case studies.
-
-- `narrative-os`  
-  AI-powered narrative research systems.
-
-- `narrative-skills`  
-  Specialized AI agent skills and workflows.
-
-- `narrative-papers`  
-  Research papers and whitepapers.
-
-## Philosophy
-
-Understand how narratives are formed.
-Understand how expectations are shaped.
-Understand how behavior and capital respond.
-
-## Connect
-
-- X: [@0xDLJ](https://x.com/0xDLJ)
-
----
-
-Independent research. Long-term thinking.
-Evidence-driven exploration.
+[官网](https://www.dongluoji.com/zh) · [The Shortcut](https://www.dongluoji.com/book) · [The Logic Letter](https://donglogic.substack.com/welcome) · [X / @thedonglogic](https://x.com/thedonglogic)
